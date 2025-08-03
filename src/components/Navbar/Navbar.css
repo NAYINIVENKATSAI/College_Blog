@@ -1,0 +1,24 @@
+.navbar1 {
+  background-color: gainsboro;
+  padding: 10px 20px;
+}
+
+.navbar2 {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+.navbar2 h3:hover{
+    border-bottom: 0.5px solid black;
+}
+
+#one {
+  width: 120px; 
+  height: auto;
+  margin-right: auto; 
+  border-radius: 50%;
+}
+
+.titles {
+  padding: 0 20px;
+}

@@ -1,0 +1,38 @@
+.login-page{
+    background:url('/Media/collge-background.webp');
+    width: 100%;
+    height: 100vh;
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.login-form{
+    width:500px;
+    height: 500px;
+    background-color: white;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+    }
+    .form-floating{
+       
+    padding: 0 10px;
+    }
+ 
+
+
+    .loginpage{
+        padding: 18px;
+        border-radius: 30px;
+        font-size: 30px;
+        cursor: pointer;
+    }
+    .loginpage:hover{
+        background-color: rgb(232, 230, 230);
+    }
