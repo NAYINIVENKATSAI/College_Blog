@@ -1,6 +1,12 @@
 .navbar1 {
   background-color: gainsboro;
+  width: 100%;
   padding: 10px 20px;
+  font-family: sans-serif;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 999;
 }
 
 .navbar2 {
@@ -8,9 +14,7 @@
   align-items: center;
   cursor: pointer;
 }
-.navbar2 h3:hover{
-    border-bottom: 0.5px solid black;
-}
+
 
 #one {
   width: 120px; 
@@ -21,4 +25,10 @@
 
 .titles {
   padding: 0 20px;
+  font-size: 20px;
+  font-weight: 530;
+  color: black;
+}
+.titles:hover{
+  border-bottom: 3px solid black;
 }

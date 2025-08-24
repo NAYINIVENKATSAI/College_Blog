@@ -42,8 +42,11 @@ console.log("Line 14:",college.category, "->" ,image);
   </div>
 </div>
   </div>
+
   </Link>
+
   )
+
 }
 
 export default Topcollege
